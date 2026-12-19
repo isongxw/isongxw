@@ -4,7 +4,6 @@
 <p align="center">
   <img src="https://img.shields.io/github/stars/isongxw?style=for-the-badge&logo=github&color=yellow" alt="Total Stars" />
   <img src="https://img.shields.io/github/followers/isongxw?style=for-the-badge&logo=github&color=blue" alt="Followers" />
-  <img src="https://img.shields.io/github/repos/isongxw?style=for-the-badge&logo=github&color=green" alt="Public Repos" />
 </p>
 
 <p align="center">
