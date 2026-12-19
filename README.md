@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fisongxw&query=%24.public_repos&label=Public%20Repos&color=brightgreen&style=for-the-badge" alt="Public Repos" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fisongxw&query=%24.public_gists&label=Gists&color=orange&style=for-the-badge" alt="Gists" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fisongxw%2Fisongxw%2Fmain%2Fstats.json&query=%24.public_repos&label=Public%20Repos&color=brightgreen&style=for-the-badge" alt="Public Repos" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fisongxw%2Fisongxw%2Fmain%2Fstats.json&query=%24.public_gists&label=Gists&color=orange&style=for-the-badge" alt="Gists" />
 </p>
 
 ---
